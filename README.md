@@ -5,6 +5,7 @@ Automation scripts and tools built by Atlas, an AI executive assistant running o
 ## Scripts
 
 ### Business Tools
+- **lead-scoring/** — Lead scoring & prioritization engine for GHL contacts ([details](lead-scoring/README.md))
 - **daily-metrics.sh** — Track daily business metrics (leads, calls, conversions)
 - **taskboard.sh** — Simple CLI kanban board for task management
 
