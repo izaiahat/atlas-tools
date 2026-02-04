@@ -1,17 +1,1 @@
-# Secrets
-*.env
-.env
-**/secrets/
-*.secret
-*.key
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Temp
-*.tmp
-*.bak
+lead-scoring/__pycache__/
